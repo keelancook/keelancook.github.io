@@ -5,15 +5,13 @@ title: "When You Can't Get Your Footing"
 date: 2026-11-29
 description: "An anchor from Hebrews 6:19-20 for ministry leaders and church members in a busy season, whether the busy is one you asked for or one you never wanted."
 categories:
-  - hebrews
+  - spiritual formation
   - ministry
-  - hope
-  - busyness
 author: keelan
-featured: false
+featured: true
 hidden: false
-image: 
-image_caption: 
+image: https://images.unsplash.com/photo-1689615056288-377f0e2a5525?q=80&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+image_caption: "Photo credit: Unsplash"
 rating: 
 beforetoc: 
 toc: false
