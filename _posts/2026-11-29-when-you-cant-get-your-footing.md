@@ -3,7 +3,7 @@ type: post
 status: published
 title: "When You Can't Get Your Footing"
 date: 2026-11-29
-description: "An anchor from Hebrews 6:19-20 for ministry leaders and church members in a busy season, whether the busy is one you asked for or one you never wanted."
+description: "An anchor from Hebrews 6:19-20 for ministry leaders and church members in a busy season."
 categories:
   - spiritual formation
   - ministry
