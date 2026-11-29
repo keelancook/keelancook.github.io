@@ -55,6 +55,8 @@ Sometimes we strive so that we look like we know what we are doing. In these mom
 
 Sometimes we strive for exactly the opposite reason; we strive out of a sense of overconfidence in our own ability. If I am not careful, I start believing my own press a little too much. Of course, we all know that God does not need us for his work to be done. And yet, it is easy to quietly shift into striving as though God does need our skill or expertise. We strive as though success is up to us.
 
+[![The Normal Christian Life](images/promo/normal-christian-life.png)](https://amzn.to/3Ihvq3H){:target="_blank"}
+
 When striving is misplaced, our feet lose their footing. Wrongly ordered striving produces unstable footing.
 
 ## An Anchored Hope
@@ -80,6 +82,8 @@ Our hope must not be in our identity, our appearance to others, or what we think
 Notice how the author of Hebrews personifies this hope. Our hope is entirely bound up in Christ, inseparable from him, secured only because he has personally gone in ahead of us. He has gone ahead of us, and the word the author uses is forerunner. The one who goes before. Couched in that word is a promise for us. We can go behind the curtain, too.
 
 This curtain, of course, refers to the temple veil. The curtain separated the most holy part of the temple, where the presence of God resided. Only the high priest could enter into that intimate presence of God. The author of Hebrews makes clear that Jesus enters through the curtain, and by doing so, gains us entry as well. Indeed, the gospels tell us this very temple veil was torn apart during the crucifixion. Entry into this intimate presence is restored for those who come through Christ.
+
+[![Redemption Accomplished and Applied](images/promo/accomplished-applied.png)](https://amzn.to/44iIJcV){:target="_blank"}
 
 This hope is an anchor, both in the busy I asked for and the busy I never wanted. It also reorients how I view my busy in the first place. I need not worry about my identity; it is found in Christ. I need not fret over my appearance; my audience is Christ. This truth anchors my soul when I feel I may lose my footing.
 
