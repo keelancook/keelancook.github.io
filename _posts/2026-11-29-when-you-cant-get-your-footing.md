@@ -10,8 +10,8 @@ categories:
 author: keelan
 featured: true
 hidden: false
-image: 
-image_caption: 
+image: https://images.unsplash.com/photo-1689615056288-377f0e2a5525?q=80&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D
+image_caption: "Photo credit: Unsplash"
 rating: 
 beforetoc: 
 toc: false
